@@ -66,10 +66,7 @@ def go():
                 print("Invalid item type.")
 
         elif choice == 2:
-            print("")
-            print("==============================================")
-            print("Display available items")
-            print("==============================================")
+            print_header("Display available items")
             for i in c:
                 if i[2] == "Yes":
                     print(i[0], i[1])
